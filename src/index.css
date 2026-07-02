@@ -1,0 +1,40 @@
+:root {
+  --bg: #e9e9ec;
+  --surface: #ffffff;
+  --dark: #14151a;
+  --accent: #d7ff3e;
+  --accent-dark: #aacc1f;
+  --text: #14151a;
+  --muted: #8a8b93;
+  --border: #e5e5e8;
+  --danger: #ff5a5a;
+  --radius-card: 28px;
+  --radius-pill: 999px;
+  --radius-sharp: 0px;
+
+  font: 16px/1.4 'Segoe UI', system-ui, Roboto, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+input, select {
+  font: inherit;
+}
